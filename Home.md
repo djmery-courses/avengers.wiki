@@ -1,4 +1,4 @@
-[Escríbame aquí](Contact)# Welcome to the avengers wiki!
+# Welcome to the avengers wiki!
 
 Hola Mundo..
 
